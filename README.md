@@ -23,12 +23,14 @@ token handling, service-catalog endpoint discovery and OpenStack error details.
 
 ## Dependency
 
+This release targets OpenStack **2026.2 (Hibiscus)**: crate version `2026.2.0`, tag `v2026.2.0`.
+
 This crate is distributed through GitHub tags, not crates.io:
 
 ```toml
 [dependencies]
-openstack-cinder = { git = "https://github.com/tikloud/openstack-cinder-rs", tag = "v0.1.0" }
-openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v0.1.0" }
+openstack-cinder = { git = "https://github.com/tikloud/openstack-cinder-rs", tag = "v2026.2.0" }
+openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }
 ```
 
 ## Usage
