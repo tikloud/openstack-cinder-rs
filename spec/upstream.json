@@ -8,5 +8,6 @@
   "sha256": "e29497ac7aae1eed88bd9280d18b60d86d1cc98fc5e2afafc488d3d004390404",
   "spec_version": "3.71",
   "title": "OpenStack Block Storage API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "29.3.0"
 }
